@@ -1,0 +1,15 @@
+# Core
+torch>=2.0.0
+torchvision>=0.15.0
+tqdm
+numpy
+Pillow
+
+# OpenAI CLIP (official repo)
+# Install from GitHub to avoid wrong PyPI package
+# If cloning repo: pip install -r requirements.txt will fetch it
+-e git+https://github.com/openai/CLIP.git@main#egg=clip
+
+# For dataset handling
+requests
+scikit-learn
